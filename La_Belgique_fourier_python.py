@@ -144,7 +144,7 @@ function drawFrame(now) {
   if (playing) { t += dt / DATA.loopSeconds; if (t >= 1.0) { t -= 1.0; traced = []; } }
 
   ctx.fillStyle = "#0b0d10"; ctx.fillRect(0, 0, canvas.width, canvas.height);
-  ctx.fillStyle = "#f8fafc"; ctx.font = "bold 34px sans-serif"; ctx.textAlign = "left"; ctx.fillText("Belgium", 42, 74);
+  ctx.fillStyle = "#f8fafc"; ctx.font = "bold 34px sans-serif"; ctx.textAlign = "left"; ctx.fillText("La Belgique", 42, 74);
   ctx.fillStyle = "#94a3b8"; ctx.font = "18px sans-serif"; ctx.fillText("drawn with Fourier epicycles", 42, 104);
   ctx.fillStyle = "#f8fafc"; ctx.font = "bold 30px sans-serif"; ctx.textAlign = "right"; ctx.fillText("N = " + currentK, canvas.width - 42, 74);
   ctx.fillStyle = "#94a3b8"; ctx.font = "17px sans-serif"; ctx.fillText("error " + errorPct.toFixed(2) + "%", canvas.width - 42, 103);
