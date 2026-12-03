@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Belgique — Fourier Border Analysis</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 860px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #1e293b;
+      background: #f8fafc;
+    }
+    h1, h2 { color: #0f172a; }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-bottom: 20px;
+    }
+    a.btn {
+      display: inline-block;
+      background: #0f766e;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-weight: 600;
+      margin-top: 8px;
+    }
+    a.btn:hover { background: #115e59; }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <h1>La Belgique: Fourier Approximation of Belgium's Border</h1>
+  <p>An applied mathematics and data analysis project examining how Fourier harmonics reconstruct Belgium's border.</p>
+
+  <div class="card">
+    <h2>1. Research Question</h2>
+    <p>How many Fourier harmonics (<em>K</em>) are needed to accurately reconstruct Belgium's border with equal-aspect latitude scaling, and how few of the strongest harmonics does it take to capture the border's overall shape?</p>
+  </div>
+
+  <div class="card">
+    <h2>2. Dataset</h2>
+    <p>Uses <strong>BEL_10m.geo.json</strong> (from Natural Earth 10m Admin 0 – Countries), resampled evenly along its arc length and scaled in longitude by <code>cos(mean_latitude)</code> to preserve equal-aspect proportions, with a 20-point fallback outline in Python if the file is unavailable.</p>
+  </div>
+
+  <div class="card">
+    <h2>3. Analyses, Visualisations &amp; Findings</h2>
+    <ul>
+      <li><strong>Analysis 1 — Approximation Error Convergence (<em>K</em> up to 300):</strong> Tracks relative reconstruction error across harmonic counts (including 100-row step-3 output), exported as <a href="fig1_error_convergence.pdf">fig1_error_convergence.pdf</a>. Error drops steeply at low <em>K</em> and levels off to tiny fractions as more harmonics are added.</li>
+      <li><strong>Analysis 2 — Harmonic Amplitude &amp; Cumulative Share:</strong> Ranks modes by strength and cumulative share, exported as <a href="fig2_harmonic_energy.pdf">fig2_harmonic_energy.pdf</a>. A small set of strong low-frequency modes captures the broad silhouette, while higher ranks refine fine border bends.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>4. Interactive Epicycle Visualisation</h2>
+    <p>Explore the split orthogonal epicycles, adjust <em>K</em>, and watch the live error readout:</p>
+    <a class="btn" href="belgium_split_epicycles.html">Open Interactive Epicycle Visualisation</a>
+  </div>
+</body>
+</html>
