@@ -21,11 +21,11 @@ How many Fourier harmonics ($K$) are needed to reconstruct the geographic border
    + **Finding:** A small group of first low-frequency modes accounts for the huge part of the border's shape, while higher-order harmonics contribute smaller and smaller refinements for fine local bends. Again, diminishing marginal return.
 
 ## Repository Structure
-+`README.md` — Project documentation, findings, repository structure, and live website URLs.
-+`BEL_10m.geo.json` — Geographic boundary dataset for Belgium. (included directly in this repository), derived from Natural Earth 1:10m Cultural Vectors (Admin 0 – Countries boundary for Belgium).
-+`La_Belgique_fourier_python.py` — Main Python script for Fourier decomposition and border reconstruction. (I asked Gemini to write me the python code. It automatically gives me the code that results in visualization with only one epicycle at first. If you want to see 2-epicycle visualization like my html here, remember to ask for a split-epicycle visualization)
-+ `Error analysis and extracting pdf visualization.py` — Python analysis script computing error convergence, harmonic rankings, and exporting the PDF figures. (also written by Gemini)
-+`fig1_error_convergence.pdf` — Exported PDF chart of reconstruction error vs. number of harmonics ($K$).
-+`fig2_harmonic_energy.pdf` — Exported PDF chart of ranked harmonic amplitudes and cumulative share.
-+`index.html` — Main HTML project overview website (also by Gemini).
-+`belgium_split_epicycles.html` — Interactive split epicycle visualisation with a $K$ slider. This is my favorite part.
++ `README.md` : Project documentation, findings, repository structure, and live website URLs.
++ `BEL_10m.geo.json` : Geographic boundary dataset for Belgium. (included directly in this repository), derived from Natural Earth 1:10m Cultural Vectors.
++ `La_Belgique_fourier_python.py` : Main Python script for Fourier decomposition and border reconstruction. (I asked Gemini to write me the python code. It automatically gives me the code that results in visualization with only one epicycle at first. If you want to see 2-epicycle visualization like my html here, remember to ask for a split-epicycle visualization)
++ `Error analysis and extracting pdf visualization.py` : Python analysis script computing error convergence, harmonic rankings, and exporting the PDF figures. (also written by Gemini)
++ `fig1_error_convergence.pdf` : Exported PDF chart of reconstruction error vs. number of harmonics ($K$).
++ `fig2_harmonic_energy.pdf` : Exported PDF chart of ranked harmonic amplitudes and cumulative share.
++ `index.html` : Main HTML project overview website (also by Gemini).
++ `belgium_split_epicycles.html` : Interactive split epicycle visualisation with a $K$ slider. This is my favorite part.
